@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #1d1d1d;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+.search-box input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.game-card {
+  background: #222;
+  padding: 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+}
+
+.game-card:hover {
+  transform: scale(1.03);
+  background: #333;
+}
